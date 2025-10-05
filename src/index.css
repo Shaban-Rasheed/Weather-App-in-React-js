@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=font-awesome&kit=c191540229");
+
+body {
+  background: linear-gradient(to right, rgb(49, 51, 108), rgb(167, 131, 222));
+  color: white;
+  padding-right: 0px;
+  padding-left: 0px;
+}
+.btn-search {
+  padding: 7px;
+  margin-bottom: 4px;
+}
+.card {
+  background: linear-gradient(to bottom, rgb(31, 39, 74), rgb(119, 80, 171));
+  color: white;
+}
